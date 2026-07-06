@@ -1,0 +1,30 @@
+{
+  "name": "cypress-orangehrm-qa-v2",
+  "version": "1.0.0",
+  "description": "Cypress BDD (Cucumber) + POM automation testing untuk OrangeHRM Demo (Login, Dashboard, Admin Menu, Add Admin User, Negative Case) dengan cypress-mochawesome-reporter",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:headed": "cypress run --headed",
+    "test": "npm run cy:run",
+    "report:clean": "rimraf cypress/reports cypress/screenshots cypress/videos",
+    "pretest": "npm run report:clean"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^26.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^15.18.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "esbuild": "^0.28.1",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.1.1",
+    "mochawesome-report-generator": "^6.3.2",
+    "rimraf": "^5.0.5"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/support/step_definitions/**/*.js"
+    ]
+  }
+}

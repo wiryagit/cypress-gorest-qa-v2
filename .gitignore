@@ -1,0 +1,15 @@
+node_modules/
+
+# Hasil eksekusi test (dibuat otomatis saat run, jangan di-commit)
+cypress/videos/
+cypress/screenshots/
+cypress/reports/
+cypress/downloads/
+
+# Fixture berisi data sensitif (username/password) - JANGAN di-commit.
+# Gunakan file *.json.example sebagai template untuk kolaborator lain.
+cypress/fixtures/users.json
+cypress/fixtures/newAdminUsers.json
+
+cypress.env.json
+.env

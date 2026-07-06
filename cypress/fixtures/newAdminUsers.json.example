@@ -1,0 +1,16 @@
+{
+  "essUser": {
+    "usernamePrefix": "cypressuser1",
+    "role": "ESS",
+    "status": "Enabled",
+    "employeeName": "Amelia",
+    "password": "QaTest#2026"
+  },
+  "adminUser": {
+    "usernamePrefix": "cypressuser2",
+    "role": "Admin",
+    "status": "Enabled",
+    "employeeName": "Amelia",
+    "password": "QaTest#2026"
+  }
+}
